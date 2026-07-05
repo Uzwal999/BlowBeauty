@@ -1,0 +1,31 @@
+import { WHATSAPP_LINK } from "@/data/site";
+
+export function Footer() {
+  return (
+    <footer className="border-t border-teal/10 bg-cream">
+      <div className="mx-auto flex max-w-7xl flex-col gap-5 px-4 py-8 text-center sm:px-6 md:flex-row md:items-center md:justify-between md:text-left lg:px-8">
+        <div>
+          <p className="font-display text-3xl font-semibold text-ink">
+            Blow Beauty Eastham
+          </p>
+          <p className="mt-2 text-sm font-semibold text-ink/60">
+            Beauty / Hair / Facials / Waxing / Lashes
+          </p>
+        </div>
+        <div className="flex flex-col items-center gap-3 md:items-end">
+          <a
+            href={WHATSAPP_LINK}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm font-bold text-teal underline decoration-brass/60 decoration-2 underline-offset-4 transition hover:text-rose"
+          >
+            Book via WhatsApp
+          </a>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ink/50">
+            &copy; {new Date().getFullYear()} Blow Beauty Eastham
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}
