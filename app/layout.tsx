@@ -19,7 +19,11 @@ const sans = Josefin_Sans({
 export const metadata: Metadata = {
   title: "Blow Beauty Eastham | Beauty Salon in Eastham",
   description:
-    "Professional threading, waxing, facials, hair colour, lashes and makeup services in Eastham."
+    "Professional threading, waxing, facials, hair colour, lashes and makeup services in Eastham.",
+  icons: {
+    icon: "/blow-beauty-logo.png",
+    apple: "/blow-beauty-logo.png"
+  }
 };
 
 export default function RootLayout({
