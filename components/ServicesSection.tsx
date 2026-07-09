@@ -34,7 +34,7 @@ export function ServicesSection() {
           </h2>
           <p className="mt-5 text-base font-light leading-8 text-ink/70 sm:text-lg">
             From everyday beauty essentials to special occasion treatments, Blow
-            Beauty Eastham offers a wide range of salon services.
+            Beauty East Ham offers a wide range of salon services.
           </p>
         </div>
 

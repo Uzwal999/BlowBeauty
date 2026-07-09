@@ -14,7 +14,7 @@ export function Hero() {
             style={{ "--delay": "80ms" } as CSSProperties}
           >
             <Sparkles className="h-4 w-4 text-rose" />
-            Beauty, hair, skin and lashes in Eastham
+            Beauty, hair, skin and lashes in East Ham
           </div>
 
           <h1
@@ -31,7 +31,7 @@ export function Hero() {
             style={{ "--delay": "300ms" } as CSSProperties}
           >
             Professional beauty, hair, waxing, facial and lash services in
-            Eastham.
+            East Ham.
           </p>
 
           <div

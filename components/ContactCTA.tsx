@@ -16,7 +16,7 @@ export function ContactCTA() {
               Ready to Book Your Appointment?
             </h2>
             <p className="mx-auto mt-5 max-w-2xl text-base font-light leading-8 text-porcelain/80 sm:text-lg">
-              Message Blow Beauty Eastham on WhatsApp to ask about services,
+              Message Blow Beauty East Ham on WhatsApp to ask about services,
               availability or appointments.
             </p>
             <div className="mt-8 flex flex-col items-center gap-4">

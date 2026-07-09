@@ -34,7 +34,7 @@ export function WhatsAppButton({
         variants[variant],
         className
       ].join(" ")}
-      aria-label="Book an appointment with Blow Beauty Eastham on WhatsApp"
+      aria-label="Book an appointment with Blow Beauty East Ham on WhatsApp"
     >
       <MessageCircle className={compact ? "h-4 w-4" : "h-5 w-5"} />
       <span className="whitespace-nowrap">{children}</span>

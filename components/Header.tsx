@@ -23,7 +23,7 @@ export function Header() {
                 Blow Beauty
               </span>
               <span className="block text-xs font-bold uppercase tracking-[0.2em] text-rose sm:tracking-[0.28em]">
-                Eastham
+                East Ham
               </span>
             </span>
           </a>

@@ -17,7 +17,7 @@ export function Footer() {
           </div>
           <div>
             <p className="font-display text-3xl font-semibold text-ink">
-              Blow Beauty Eastham
+              Blow Beauty East Ham
             </p>
             <p className="mt-2 text-sm font-semibold text-ink/60">
               Beauty / Hair / Facials / Waxing / Lashes
@@ -34,7 +34,7 @@ export function Footer() {
             Book via WhatsApp
           </a>
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ink/50">
-            &copy; {new Date().getFullYear()} Blow Beauty Eastham
+            &copy; {new Date().getFullYear()} Blow Beauty East Ham
           </p>
         </div>
       </div>

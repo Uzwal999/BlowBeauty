@@ -30,7 +30,7 @@ export function FeaturedServices() {
               <div className="image-polish relative aspect-[4/3] overflow-hidden">
                 <Image
                   src={service.image}
-                  alt={`${service.title} at Blow Beauty Eastham`}
+                  alt={`${service.title} at Blow Beauty East Ham`}
                   fill
                   className="object-cover transition duration-500 group-hover:scale-105"
                   sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 92vw"

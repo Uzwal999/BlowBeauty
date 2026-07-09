@@ -27,7 +27,7 @@ export function About() {
               About
             </p>
             <h2 className="mt-3 font-display text-4xl font-semibold text-ink sm:text-6xl">
-              Your Local Beauty Salon in Eastham
+              Your Local Beauty Salon in East Ham
             </h2>
             <p className="mt-8 max-w-sm border-l border-brass/50 pl-5 text-sm font-semibold leading-7 text-teal">
               Warm service, careful treatments and quick WhatsApp booking for
@@ -38,7 +38,7 @@ export function About() {
 
         <div>
           <p className="text-lg font-light leading-9 text-ink/70">
-            At Blow Beauty Eastham, we offer friendly, professional beauty
+            At Blow Beauty East Ham, we offer friendly, professional beauty
             treatments designed to help you look and feel your best. Whether you
             need threading, waxing, facials, hair colour, lash extensions,
             makeup or a relaxing treatment, our team is here to make your salon
